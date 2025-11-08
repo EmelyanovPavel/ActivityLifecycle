@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">ActivityLifecycle</string>
+    <string name="demo_life_cycle">Demonstration Activity Lifecycle</string>
+    <string name="counter_1">On click</string>
+    <string name="counter_2">Click listener</string>
+    <string name="counter_3">Listener activity</string>
+    <string name="counter_4">Listener field</string>
+    <string name="_0">0</string>
+</resources>
